@@ -3,3 +3,8 @@ For lab 12 in cs1121
 
 What was your favorite lab?
 We both agreed that Lab 9, the Rock, Paper, Scissors one was fun to work on. In this lab, you had to write a program to play rock, paper, scissors with the user. Mainly this lab worked on how to use random number generators inside of java. This random number generator was used by the computer to choose between 1,2 or 3. those numbers corilated to one of the options in the game(rock,paper,scissors). We also had to work with scanner to get the users imput when playing rock, paper, scissors.
+
+Mason V -
+In lab 9 I learned about how to work with a scanner and how to run a random number generator in java. The things I liked about this lab was that it felt like we were learning through a task that didn’t seem like it had no goal other than to teach. This lab was fun and built some students first game in java. Something I found interesting in the lab was when we figured out how to get the prompts to show up when you won vs when you lost. We had something minor wrong and it was throwing us off track because we couldn’t find it, but when we did the feeling was amazing cause then the game worked. 
+
+I would say the biggest things we learned were how to use a scanner to run the inputs from the user with what the code has and how to use a random number generator to get the computer to choose from a set number of options. Once you figured that out you just had to code in what prompts would show up when you got certain endings in the game.
